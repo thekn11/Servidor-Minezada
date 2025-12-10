@@ -1,0 +1,2 @@
+# Servidor-Minezada
+Servidor Minezada
